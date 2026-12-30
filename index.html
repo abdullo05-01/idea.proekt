@@ -1,13 +1,5 @@
+
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="./style.css">
-</head>
-<body>
-    <!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
@@ -17,27 +9,64 @@
 </head>
 <body>
 
-    <header class="header">
+<header class="header">
 
-        <div class="logo">
+    <div class="logo">
+        <a href="./index.html">
             <img src="./Современный аптечный логотип с зелёным крестом и капсулой.png" alt="Apteka">
-        </div>
+        </a>
+    </div>
 
-        <nav class="menu">
-            <a href="#">Главная</a>
-            <a href="#">Каталог</a>
-            <a href="#">О нас</a>
-            <a href="#">Контакты</a>
-        </nav>
+    <!-- Mobile menu -->
+    <input type="checkbox" id="menu-toggle">
 
-        <div class="button">
+    <label for="menu-toggle" class="menu-btn">
+        ☰
+    </label>
+       
+
+    <div class="search">
+        <span>⌕</span>
+        <input type="text"
+        placeholder="Ҷустуҷӯи дору, витамин ё моддаи фаъол...">
+    </div>
+    <br>
+    <nav class="menu">
+        <a href="./index.html">Главная</a>
+       <br>
+        <a href="./O.HAC.html">О нас</a>
+        <a href="./kontact.html">Контакты</a>
+    </nav>
+<br>
+    <!-- Login -->
+    <input type="checkbox" id="login">
+
+    <label for="login" class="login-btn">
+        Войти
+    </label>
+
+    <div class="modal">
+        <div class="login-box">
+
+            <label for="login" class="close">×</label>
+
+            <h2>Добро пожаловать!</h2>
+            <p>Войдите в свой аккаунт</p>
+
+            <input type="email" placeholder="Gmail">
+            <input type="password" placeholder="Пароль">
+
             <button>Войти</button>
-        </div>
 
-    </header>
-    <section class="hero">
+        </div>
+    </div>
+
+</header>
+
+<section class="hero">
 
     <div class="hero-text">
+
         <h1>Здоровье начинается здесь</h1>
 
         <p>
@@ -45,18 +74,17 @@
             и товары для вашего здоровья
             в одном месте.
         </p>
-
-        <button>Посмотреть каталог</button>
-    </div>
-
-    <div class="hero-img">
+ <div class="hero-img">
         <img src="./ChatGPT Image 28 дек. 2026 г., 23_30_43.png" alt="Medicine">
+    </div><br>
+        <a href="./katalog.html"> Посмотреть каталог </a> 
+
     </div>
+
+   
 
 </section>
 
 
-</body>
-</html>
 </body>
 </html>
