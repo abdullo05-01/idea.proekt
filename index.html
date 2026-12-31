@@ -1,90 +1,173 @@
-
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="tg">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Apteka</title>
+    <title>Apteka — Асосӣ</title>
+    <link rel="stylesheet" href="katalog.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="header">
-
     <div class="logo">
         <a href="./index.html">
-            <img src="./Современный аптечный логотип с зелёным крестом и капсулой.png" alt="Apteka">
+            <img src="./logo.png" alt="Apteka">
         </a>
     </div>
 
-    <!-- Mobile menu -->
-    <input type="checkbox" id="menu-toggle">
-
-    <label for="menu-toggle" class="menu-btn">
-        ☰
-    </label>
-       
-
     <div class="search">
         <span>⌕</span>
-        <input type="text"
-        placeholder="Ҷустуҷӯи дору, витамин ё моддаи фаъол...">
+        <input type="text" placeholder="Ҷустуҷӯи дору...">
     </div>
-    <br>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="burger-btn" aria-label="Меню">☰</label>
+
     <nav class="menu">
-        <a href="./index.html">Главная</a>
-       <br>
-        <a href="./O.HAC.html">О нас</a>
-        <a href="./kontact.html">Контакты</a>
+        <a href="./index.html" class="active">Асосӣ</a>
+        <a href="./katalog.html">Каталог</a>
+        <a href="./O.HAC.html">Дар бораи мо</a>
+        <a href="./kontact.html">Тамос</a>
     </nav>
-<br>
-    <!-- Login -->
-    <input type="checkbox" id="login">
-
-    <label for="login" class="login-btn">
-        Войти
-    </label>
-
-    <div class="modal">
-        <div class="login-box">
-
-            <label for="login" class="close">×</label>
-
-            <h2>Добро пожаловать!</h2>
-            <p>Войдите в свой аккаунт</p>
-
-            <input type="email" placeholder="Gmail">
-            <input type="password" placeholder="Пароль">
-
-            <button>Войти</button>
-
-        </div>
-    </div>
-
 </header>
 
 <section class="hero">
-
     <div class="hero-text">
-
-        <h1>Здоровье начинается здесь</h1>
-
+        <span class="hero-badge">Дорухонаи онлайн · 24/7</span>
+        <h1>Саломатӣ аз ин ҷо оғоз мешавад</h1>
         <p>
-            Все необходимые лекарства
-            и товары для вашего здоровья
-            в одном месте.
+            Ҳамаи доруҳои зарурӣ ва молҳои саломатӣ дар як ҷо.
         </p>
- <div class="hero-img">
-        <img src="./ChatGPT Image 28 дек. 2026 г., 23_30_43.png" alt="Medicine">
-    </div><br>
-        <a href="./katalog.html"> Посмотреть каталог </a> 
 
+        <div class="hero-actions">
+            <a href="./katalog.html" class="btn-primary">Дидани каталог</a>
+            <a href="./kontact.html" class="btn-secondary">Бо мо тамос гиред</a>
+        </div>
+
+        <div class="hero-stats">
+            <div><strong>1000+</strong><span>Маҳсулот</span></div>
+            <div><strong>60 мин</strong><span>Расонидан</span></div>
+            <div><strong>24/7</strong><span>Дастгирӣ</span></div>
+        </div>
     </div>
 
-   
-
+    <div class="hero-img">
+        <img src="./ChatGPT Image 28 дек. 2026 г., 23_30_43.png" alt="Доруворӣ">
+    </div>
 </section>
 
+<main class="home-main">
+
+    <!-- Категорияҳои зуд -->
+    <section class="home-section">
+        <div class="section-head">
+            <h2>Категорияҳои маъмул</h2>
+            <a href="./katalog.html">Ҳамаи каталог →</a>
+        </div>
+
+        <div class="quick-cats">
+            <a class="quick-card" href="./lekarstva.html">
+                <span>🌡️</span>
+                <h3>Таб</h3>
+                <p>Пасткунандаи таб ва дард</p>
+            </a>
+            <a class="quick-card" href="./lekarstva.html">
+                <span>🤧</span>
+                <h3>Грипп</h3>
+                <p>Воситаҳои зидди грипп ва шамолхӯрӣ</p>
+            </a>
+            <a class="quick-card" href="./lekarstva.html">
+                <span>❤️</span>
+                <h3>Дил</h3>
+                <p>Дастгирии дил ва рагҳои хун</p>
+            </a>
+            <a class="quick-card" href="./katalog.html">
+                <span>🩺</span>
+                <h3>Медтехника</h3>
+                <p>Тонометр, термометр ва ғ.</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- Серхаридҳо -->
+    <section class="home-section">
+        <div class="section-head">
+            <h2>Маҳсулоти серхарид</h2>
+            <a href="./lekarstva.html">Ба доруҳо →</a>
+        </div>
+
+        <div class="popular-grid">
+            <div class="pop-card">
+                <span class="tag">Бе ретсепт</span>
+                <div class="pop-icon">🌡️</div>
+                <h3>Paracetamol 500 mg</h3>
+                <p>20 ҳаб · Таб ва дарди сар</p>
+                <div class="pop-bottom">
+                    <strong>14 TJS</strong>
+                    <a href="./lekarstva.html">Бингар</a>
+                </div>
+            </div>
+
+            <div class="pop-card">
+                <span class="tag">Бе ретсепт</span>
+                <div class="pop-icon">🤧</div>
+                <h3>Teraflu ExtraTab</h3>
+                <p>10 ҳаб · Грипп ва бинибандӣ</p>
+                <div class="pop-bottom">
+                    <strong>56 TJS</strong>
+                    <a href="./lekarstva.html">Бингар</a>
+                </div>
+            </div>
+
+            <div class="pop-card">
+                <span class="tag rx">Бо ретсепт</span>
+                <div class="pop-icon">❤️</div>
+                <h3>Kardiomagnil 75 mg</h3>
+                <p>30 ҳаб · Ҳимояи дил</p>
+                <div class="pop-bottom">
+                    <strong>52 TJS</strong>
+                    <a href="./lekarstva.html">Бингар</a>
+                </div>
+            </div>
+
+            <div class="pop-card">
+                <span class="tag">Кафолат</span>
+                <div class="pop-icon">🩺</div>
+                <h3>Тонометри автоматии AND</h3>
+                <p>Фишори хун ва набз</p>
+                <div class="pop-bottom">
+                    <strong>320 TJS</strong>
+                    <a href="./katalog.html">Бингар</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Баннери маслиҳат -->
+    <section class="cta-banner">
+        <div>
+            <h2>Дору ёфта натавонистед?</h2>
+            <p>Ба фармасевт занг занед ё дар саҳифаи Тамос паём фиристед.</p>
+        </div>
+        <div class="cta-actions">
+            <a href="tel:+992389999998" class="btn-light">+992 38 999 99 98</a>
+            <a href="./kontact.html" class="btn-outline">Тамос</a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="home-footer">
+    <div>
+        <h3>Apteka</h3>
+        <p>ш. Душанбе, хиёбони Рӯдакӣ 48 · 24/7</p>
+    </div>
+    <div>
+        <p>+992 38 999 99 98</p>
+        <p>Реҷаи кор: 24/7</p>
+    </div>
+</footer>
 
 </body>
 </html>

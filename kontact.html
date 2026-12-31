@@ -1,107 +1,161 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tg">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="./kontact.css">
+    <title>Тамос - Apteka</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="kontact.css">
 </head>
 <body>
-    
-   <header class="header">
 
+<header class="header">
     <div class="logo">
         <a href="./index.html">
-            <img src="./Современный аптечный логотип с зелёным крестом и капсулой.png" alt="Apteka">
+            <img src="./logo.png" alt="Apteka">
         </a>
     </div>
 
-    <!-- Mobile menu -->
-    <input type="checkbox" id="menu-toggle">
+    <div class="search">
+        <span>⌕</span>
+        <input type="text" placeholder="Ҷустуҷӯи дору...">
+    </div>
 
-    <label for="menu-toggle" class="menu-btn">
-        ☰
-    </label>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="burger-btn" aria-label="Меню">☰</label>
 
     <nav class="menu">
-        <a href="./index.html">Главная</a>
+        <a href="./index.html">Асосӣ</a>
         <a href="./katalog.html">Каталог</a>
-        <a href="./O.HAC.html">О нас</a>
-        <a href="./kontact.html">Контакты</a>
+        <a href="./O.HAC.html">Дар бораи мо</a>
+        <a href="./kontact.html" class="active">Тамос</a>
     </nav>
-
-    <!-- Login -->
-    <input type="checkbox" id="login">
-
-    <label for="login" class="login-btn">
-        Войти
-    </label>
-
-    <div class="modal">
-        <div class="login-box">
-
-            <label for="login" class="close">×</label>
-
-            <h2>Добро пожаловать!</h2>
-            <p>Войдите в свой аккаунт</p>
-
-            <input type="email" placeholder="Gmail">
-            <input type="password" placeholder="Пароль">
-
-            <button>Войти</button>
-
-        </div>
-    </div>
-
 </header>
-    
-<section class="contact">
-    <h2>Contact <span>Me</span></h2>
 
-    <div class="contact-container">
+<main class="contact-page">
 
-        <a href="https://github.com/abdullo05-01" class="contact-item">
-            <div class="icon-box">
-                <i class="fa-brands fa-github"></i>
+    <section class="contact-hero">
+        <h1>Бо мо дар тамос шавед</h1>
+        <p>Барои маслиҳати фармасевт, фармоиши дору ё ҳамкорӣ ҳамеша дар хидмати шумоем.</p>
+    </section>
+
+    <!-- 1. 4 иконкаи шабакаҳои иҷтимоӣ ва тамос -->
+    <section class="social-grid">
+        <a class="social-card" href="https://t.me/" target="_blank">
+            <div class="social-icon telegram">
+                <svg viewBox="0 0 24 24" fill="white"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
             </div>
-            <p>Telegram</p>
+            <h3>Telegram</h3>
+            <p>@shifo_apteka</p>
         </a>
 
-        <a href="#" class="contact-item">
-            <div class="icon-box">
-                <i class="fa-brands fa-instagram"><img src="Instagram.svg" alt=""></i>
+        <a class="social-card" href="https://instagram.com/" target="_blank">
+            <div class="social-icon instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="white"/></svg>
             </div>
-            <p>Instagram</p>
+            <h3>Instagram</h3>
+            <p>@shifo.apteka.tj</p>
         </a>
 
-        <a href="mailto:your@email.com" class="contact-item">
-            <div class="icon-box">
-                <i class="fa-solid fa-envelope"></i>
+        <a class="social-card" href="mailto:info@shifo-apteka.tj">
+            <div class="social-icon email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
             </div>
-            <p>Email</p>
+            <h3>Email</h3>
+            <p>info@shifo-apteka.tj</p>
         </a>
 
-        <a href="tel:+992389999998" class="contact-item">
-            <div class="icon-box">
-                <i class="fa-solid fa-phone"></i>
+        <a class="social-card" href="tel:+992389999998">
+            <div class="social-icon phone">
+                <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.77.65 2.6a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.48-1.22a2 2 0 0 1 2.11-.45c.83.31 1.7.53 2.6.65A2 2 0 0 1 22 16.92z"/></svg>
             </div>
-            <p>Tel</p>
+            <h3>Телефон</h3>
+            <p>+992 38 999 99 98</p>
         </a>
+    </section>
 
-    </div>
-</section>
+    <!-- 2. Маълумот ва формаи паём -->
+    <section class="contact-main">
+        <div class="info-box">
+            <h2>Маълумоти дорухона</h2>
 
-<footer class="footer">
-    <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
-        <path d="M0,75 C180,0 280,160 480,110 S760,30 950,80 S1250,120 1440,0 L1440,150 L0,150 Z"/>
-    </svg>
+            <div class="info-item">
+                <span>📍</span>
+                <div>
+                    <strong>Суроға</strong>
+                    <p>ш. Душанбе, хиёбони Рӯдакӣ 48</p>
+                </div>
+            </div>
 
-    <p>Design By Abdullo</p>
-</footer>
+            <div class="info-item">
+                <span>🕒</span>
+                <div>
+                    <strong>Реҷаи корӣ</strong>
+                    <p>Шабонарӯзӣ: 24/7 (бе рӯзи истироҳат)</p>
+                </div>
+            </div>
 
-<!-- Font Awesome Icons -->
-<script src="https://kit.fontawesome.com/ВАШ-КОД.js"
-crossorigin="anonymous"></script>
+            <div class="info-item">
+                <span>🚚</span>
+                <div>
+                    <strong>Расонидан</strong>
+                    <p>Дар дохили шаҳр то 60 дақиқа</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span>☎️</span>
+                <div>
+                    <strong>Рақами боварӣ</strong>
+                    <p>+992 38 999 99 98</p>
+                </div>
+            </div>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+            <h2>Паём фиристед</h2>
+            <p>Савол ё фармоиши худро нависед, мо ба зудӣ ҷавоб медиҳем.</p>
+
+            <input type="text" placeholder="Номи шумо" required>
+            <input type="tel" placeholder="Рақами телефон (+992 ...)" required>
+            <input type="email" placeholder="Email (ихтиёрӣ)">
+            <textarea rows="4" placeholder="Паёми шумо..." required></textarea>
+
+            <button type="submit">Ирсоли паём</button>
+        </form>
+    </section>
+
+    <!-- 3. Харита -->
+    <section class="map-section">
+        <h2>Мо дар харита</h2>
+        <iframe
+            src="https://maps.google.com/maps?q=Dushanbe%20Rudaki%2048&t=&z=14&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </section>
+
+    <!-- 4. Саволҳои маъмул (FAQ — бе JS) -->
+    <section class="faq-section">
+        <h2>Саволҳои зуд-зуд додашаванда</h2>
+
+        <details>
+            <summary>Расонидани дору чанд вақт мегирад?</summary>
+            <p>Дар дохили шаҳри Душанбе одатан аз 30 то 60 дақиқа.</p>
+        </details>
+
+        <details>
+            <summary>Оё шабона ҳам кор мекунед?</summary>
+            <p>Бале, дорухонаи мо 24/7 бе рӯзи истироҳат фаъолият мекунад.</p>
+        </details>
+
+        <details>
+            <summary>Чӣ тавр бо фармасевт маслиҳат кунам?</summary>
+            <p>Ба рақами +992 38 999 99 98 занг занед ё дар Telegram нависед.</p>
+        </details>
+    </section>
+
+</main>
 
 </body>
 </html>

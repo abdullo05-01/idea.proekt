@@ -1,93 +1,156 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tg">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Дар бораи мо - Apteka</title>
+    <link rel="stylesheet" href="kontact.css">
+    <link rel="stylesheet" href="katalog.css">
     <link rel="stylesheet" href="./O.HAC.css">
 </head>
 <body>
-<header class="header">
 
+<header class="header">
     <div class="logo">
         <a href="./index.html">
-            <img src="./Современный аптечный логотип с зелёным крестом и капсулой.png" alt="Apteka">
+            <img src="./logo.png" alt="Apteka">
         </a>
     </div>
 
-    <!-- Mobile menu -->
-    <input type="checkbox" id="menu-toggle">
-
-    <label for="menu-toggle" class="menu-btn">
-        ☰
-    </label>
-
-    <nav class="menu">
-        <a href="./index.html">Главная</a>
-        <a href="./katalog.html">Каталог</a>
-        <a href="./O.HAC.html">О нас</a>
-        <a href="./kontact.html">Контакты</a>
-    </nav>
-
-    <!-- Login -->
-    <input type="checkbox" id="login">
-
-    <label for="login" class="login-btn">
-        Войти
-    </label>
-
-    <div class="modal">
-        <div class="login-box">
-
-            <label for="login" class="close">×</label>
-
-            <h2>Добро пожаловать!</h2>
-            <p>Войдите в свой аккаунт</p>
-
-            <input type="email" placeholder="Gmail">
-            <input type="password" placeholder="Пароль">
-
-            <button>Войти</button>
-
-        </div>
+    <div class="search">
+        <span>⌕</span>
+        <input type="text" placeholder="Ҷустуҷӯи дору...">
     </div>
 
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="burger-btn" aria-label="Меню">☰</label>
+
+    <nav class="menu">
+        <a href="./index.html">Асосӣ</a>
+        <a href="./katalog.html">Каталог</a>
+        <a href="./O.HAC.html" class="active">Дар бораи мо</a>
+        <a href="./kontact.html">Тамос</a>
+    </nav>
 </header>
 
-   
-    <section class="about">
-
+<section class="about">
     <div class="about-img">
-       
+        <img src="./8h5a1310-5d8b3d56c61ab8.75089816--xxl@2x.jpeg" alt="Дорухонаи мо">
     </div>
 
     <div class="about-text">
+        <span class="about-label">ДАР БОРАИ ДОРУХОНАИ МО</span>
 
-        <h2>О нашей аптеке</h2>
+        <h2>
+            Саломатии шумо —<br>
+            ғамхории асосии мост!
+        </h2>
 
-        <p>
-            Мы заботимся о вашем здоровье.
-            В нашей аптеке вы найдете
-            качественные лекарства и
-            товары для здоровья.
+        <p class="about-description">
+            Мо ба саломатии шумо ғамхорӣ мекунем.
+            Дар дорухонаи мо шумо доруҳои босифат,
+            витаминҳо ва молҳои саломатиро пайдо мекунед.
+            Мо ҳамеша омодаем ба шумо кумак кунем!
         </p>
 
         <div class="about-info">
-            <div class="info">
+            <div class="info-card">
+                <span>💊</span>
                 <h3>1000+</h3>
-                <p>Товаров</p>
+                <p>Маҳсулот</p>
             </div>
 
-            <div class="info">
+            <div class="info-card">
+                <span>🕒</span>
                 <h3>24/7</h3>
-                <p>Поддержка</p>
+                <p>Дастгирӣ</p>
             </div>
         </div>
 
-        <button>Подробнее</button>
-
+        <a href="./katalog.html" class="about-btn">
+            Муфассалтар <span>→</span>
+        </a>
     </div>
-
 </section>
+
+<main class="about-extra">
+
+    <!-- 1. Омор -->
+    <section class="stats-strip">
+        <div class="stat-box">
+            <strong>1000+</strong>
+            <span>Дору ва молҳои тиббӣ</span>
+        </div>
+        <div class="stat-box">
+            <strong>60 мин</strong>
+            <span>Расонидан дар шаҳр</span>
+        </div>
+        <div class="stat-box">
+            <strong>100%</strong>
+            <span>Сертификати сифат</span>
+        </div>
+        <div class="stat-box">
+            <strong>24/7</strong>
+            <span>Маслиҳати фармасевт</span>
+        </div>
+    </section>
+
+    <!-- 2. Чаро моро интихоб мекунанд -->
+    <section class="about-section">
+        <h2>Чаро моро интихоб мекунанд?</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <span>🛡️</span>
+                <h3>Сифати кафолатдодашуда</h3>
+                <p>Ҳамаи доруҳо ва витаминҳо аз таъминкунандагони расмӣ бо ҳуҷҷат ва шароити дурусти нигоҳдорӣ мебошанд.</p>
+            </div>
+            <div class="feature-card">
+                <span>🩺</span>
+                <h3>Медтехникаи санҷидашуда</h3>
+                <p>Тонометр, термометр, ингалятор ва глюкометр бо кафолати расмӣ барои истифодаи хона ва клиника.</p>
+            </div>
+            <div class="feature-card">
+                <span>💬</span>
+                <h3>Дастгирии фаврӣ</h3>
+                <p>Дар интихоби витамин, молҳои кӯдакона ва тарзи истифодаи умумӣ кӯмак мерасонем.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Чӣ тавр кор мекунем -->
+    <section class="about-section">
+        <h2>Чӣ тавр фармоиш диҳед?</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+                <div class="step-num">1</div>
+                <h3>Маҳсулотро ёбед</h3>
+                <p>Ба каталог дароед ё номи дору / моддаи фаъолро ҷустуҷӯ кунед.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-num">2</div>
+                <h3>Дар тамос шавед</h3>
+                <p>Дар саҳифаи Тамос паём фиристед ё занг занед.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-num">3</div>
+                <h3>Дарёфт кунед</h3>
+                <p>Фармоишро зуд қабул кунед ё бевосита аз дорухона гиред.</p>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="about-footer">
+    <div>
+        <h3>Apteka</h3>
+        <p>ш. Душанбе, хиёбони Рӯдакӣ 48</p>
+    </div>
+    <div>
+        <p>+992 38 999 99 98</p>
+        <p>Реҷаи кор: 24/7</p>
+    </div>
+</footer>
+
 </body>
 </html>
