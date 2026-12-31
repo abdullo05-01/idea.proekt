@@ -231,7 +231,10 @@ body {
 #c-all:checked ~ .categories label[for="c-all"],
 #c-tab:checked ~ .categories label[for="c-tab"],
 #c-grip:checked ~ .categories label[for="c-grip"],
-#c-dil:checked ~ .categories label[for="c-dil"] {
+#c-dil:checked ~ .categories label[for="c-dil"],
+#c-vit:checked ~ .categories label[for="c-vit"],
+#c-med:checked ~ .categories label[for="c-med"],
+#c-det:checked ~ .categories label[for="c-det"] {
     background: #169447;
     color: #ffffff;
     border-color: #169447;
@@ -257,6 +260,9 @@ body {
 #c-tab:checked ~ .products .cat-tab { display: flex; }
 #c-grip:checked ~ .products .cat-grip { display: flex; }
 #c-dil:checked ~ .products .cat-dil { display: flex; }
+#c-vit:checked ~ .products .cat-vit { display: flex; }
+#c-med:checked ~ .products .cat-med { display: flex; }
+#c-det:checked ~ .products .cat-det { display: flex; }
 
 .status {
     align-self: flex-start;

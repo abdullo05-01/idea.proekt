@@ -3,23 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Витаминҳо - Apteka</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Каталог - Apteka</title>
     <link rel="stylesheet" href="katalog.css">
-    <link rel="stylesheet" href="./lekarstva.css">
+    <link rel="stylesheet" href="kontact.css">
 </head>
 <body>
 
 <header class="header">
     <div class="logo">
         <a href="./index.html">
-            <img src="./logo.png" alt="Apteka">
+            <img src="./Современный аптечный логотип с зелёным крестом и капсулой.png" alt="Apteka">
         </a>
     </div>
 
     <div class="search">
         <span>⌕</span>
-        <input type="text" placeholder="Ҷустуҷӯи витамин...">
+        <input type="text" placeholder="Ҷустуҷӯи дору...">
     </div>
 
     <input type="checkbox" id="nav-toggle" class="nav-toggle">
@@ -33,160 +32,385 @@
     </nav>
 </header>
 
-<main class="lekarstva-page">
+<section class="catalog">
+    <h1>Каталоги мо</h1>
+    <p class="catalog-subtitle">Ҳамаи молҳои зарурӣ барои саломатии шумо</p>
 
-    <!-- Сухани манфиатдор дар аввали сайт -->
-    <div class="health-quote">
-        <span>💚</span>
-        <div>
-            <strong>Саломатӣ — гаронбаҳотарин сарват аст.</strong>
-            <p>Витамин ва иловаҳои ғизоиро бо маслиҳати духтур интихоб кунед — мо 24/7 дар хизмати шумоем.</p>
+    <div class="catalog-container">
+        <div class="product-card">
+            <img src="./Preparaty-pri-sudorogah.jpg" alt="Доруворӣ">
+            <h2>Доруворӣ</h2>
+            <p>Доруҳои босифат барои саломатӣ</p>
+            <a href="./lekarstva.html">Бингар</a>
+        </div>
+
+        <div class="product-card">
+            <img src="./Vitaminy-Istorija-otkrytija-i-obshhaja-harakteristika-2.jpg" alt="Витаминҳо">
+            <h2>Витаминҳо</h2>
+            <p>Витаминҳо ва иловаҳои фоиданок</p>
+            <a href="./vitamin.html">Бингар</a>
+        </div>
+
+        <div class="product-card">
+            <img src="./6275558846.jpg" alt="Медтехника">
+            <h2>Медтехника</h2>
+            <p>Асбобҳо ва таҷҳизоти тиббӣ</p>
+            <a href="./medtexnik.html">Бингар</a>
+        </div>
+
+        <div class="product-card">
+            <img src="./HTB1SpLkKb9YBuNjy0Fgq6AxcXXap.jpg" alt="Молҳои кӯдакона">
+            <h2>Молҳои кӯдакона</h2>
+            <p>Молҳо барои кӯдакон</p>
+            <a href="./detskie.html">Бингар</a>
         </div>
     </div>
+</section>
 
+<section class="pharmacy" id="hamash-section">
     <div class="catalog-header">
         <div>
-            <h1>Витаминҳо</h1>
-            <p>Рӯйхати витаминҳо ва иловаҳои фоиданок (ҷойи акс холӣ барои суратҳои шумо).</p>
+            <h2>Каталоги пурра</h2>
+            <p>Категорияро интихоб кунед ё номи маҳсулотро дар қисми болои саҳифа ҷӯед.</p>
         </div>
-        <span>16 маҳсулот</span>
+        <span>61 маҳсулот</span>
+    </div>
+
+    <!-- Радио-филтр (бе JavaScript) -->
+    <input class="cat-radio" type="radio" name="cat" id="c-all" checked>
+    <input class="cat-radio" type="radio" name="cat" id="c-tab">
+    <input class="cat-radio" type="radio" name="cat" id="c-grip">
+    <input class="cat-radio" type="radio" name="cat" id="c-dil">
+    <input class="cat-radio" type="radio" name="cat" id="c-vit">
+    <input class="cat-radio" type="radio" name="cat" id="c-med">
+    <input class="cat-radio" type="radio" name="cat" id="c-det">
+
+    <div class="categories">
+        <label for="c-all">Ҳамаш</label>
+        <label for="c-tab">Таб</label>
+        <label for="c-grip">Грипп</label>
+        <label for="c-dil">Дил</label>
+        <label for="c-vit">Витаминҳо</label>
+        <label for="c-med">Медтехника</label>
+        <label for="c-det">Кӯдакона</label>
     </div>
 
     <div class="products products-25">
-        <!-- 1 -->
-        <div class="product">
+        <!-- ================= ДОРУВОРӢ (25) ================= -->
+        <div class="product cat-tab">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./Paracetamol 500 mg.png" alt="Paracetamol 500 mg">
+            <h3>Paracetamol 500 mg</h3>
+            <p>20 ҳаб · Таб ва дарди сар.</p>
+            <div class="product-bottom"><strong>14 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-tab">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./Ibuprofen Forte 400 mg.jpg" alt="Ibuprofen Forte 400 mg">
+            <h3>Ibuprofen Forte 400 mg</h3>
+            <p>24 ҳаб · Дард ва илтиҳоб.</p>
+            <div class="product-bottom"><strong>38 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-tab">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./Efferalgan 500 mg.jpg" alt="Efferalgan 500 mg">
+            <h3>Efferalgan 500 mg</h3>
+            <p>16 ҳаб · Пасткунандаи ҳарорат.</p>
+            <div class="product-bottom"><strong>28 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-tab">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./Nurofen 200 mg.webp" alt="Nurofen 200 mg">
+            <h3>Nurofen 200 mg</h3>
+            <p>12 ҳаб · Дарди дандон ва таб.</p>
+            <div class="product-bottom"><strong>26 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-tab">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./Citramon P.png" alt="Цитрамон П">
+            <h3>Цитрамон П</h3>
+            <p>10 ҳаб · Дарди сар.</p>
+            <div class="product-bottom"><strong>10 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-grip">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./Teraflu ExtraTab.jpg" alt="Teraflu ExtraTab">
+            <h3>Teraflu ExtraTab</h3>
+            <p>10 ҳаб · Грипп ва бинибандӣ.</p>
+            <div class="product-bottom"><strong>56 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-grip">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./Rinza 10 hab.png" alt="Rinza 10 hab">
+            <h3>Rinza 10 hab</h3>
+            <p>Шамолхӯрӣ ва аломатҳои грипп.</p>
+            <div class="product-bottom"><strong>24 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-grip">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./Akva Maris Sprey 30 ml.jpg" alt="Akva Maris Sprey 30 ml">
+            <h3>Akva Maris Sprey 30 ml</h3>
+            <p>Шустушӯи бинӣ.</p>
+            <div class="product-bottom"><strong>48 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-grip">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./ACC 200 mg.webp" alt="ACC 200 mg">
+            <h3>ACC 200 mg</h3>
+            <p>20 ҳаб · Балғамрон.</p>
+            <div class="product-bottom"><strong>64 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-grip">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./Strepsils 24 hab.jpeg" alt="Strepsils 24 hab">
+            <h3>Strepsils 24 hab</h3>
+            <p>Барои дарди гулӯ.</p>
+            <div class="product-bottom"><strong>49 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-dil">
+            <span class="status prescription">Бо ретсепт</span>
+            <img class="product-img" src="./Kardiomagnil 75 mg.jpg" alt="Kardiomagnil 75 mg">
+            <h3>Kardiomagnil 75 mg</h3>
+            <p>30 ҳаб · Ҳимояи дил.</p>
+            <div class="product-bottom"><strong>52 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-dil">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./Panangin 50 hab.jpg" alt="Panangin 50 hab">
+            <h3>Panangin 50 hab</h3>
+            <p>Калий ва магний · Дил.</p>
+            <div class="product-bottom"><strong>45 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-dil">
+            <span class="status prescription">Бо ретсепт</span>
+            <img class="product-img" src="./Prestarium A 5 mg.png" alt="Prestarium A 5 mg">
+            <h3>Prestarium A 5 mg</h3>
+            <p>30 ҳаб · Фишори хун.</p>
+            <div class="product-bottom"><strong>76 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-dil">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./Validol 60 mg.jpg" alt="Validol 60 mg">
+            <h3>Validol 60 mg</h3>
+            <p>10 ҳаб · Оромкунандаи дил.</p>
+            <div class="product-bottom"><strong>18 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-dil">
+            <span class="status prescription">Бо ретсепт</span>
+            <img class="product-img" src="./Konkor 5 mg.jpg" alt="Konkor 5 mg">
+            <h3>Konkor 5 mg</h3>
+            <p>30 ҳаб · Назорати набз.</p>
+            <div class="product-bottom"><strong>58 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-tab">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./No-shpa 40 mg.jpg" alt="No-shpa 40 mg">
+            <h3>No-shpa 40 mg</h3>
+            <p>100 ҳаб · Зидди спазм.</p>
+            <div class="product-bottom"><strong>62 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-grip">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./Smekta 10 paketik.jpg" alt="Smekta 10 paketik">
+            <h3>Smekta 10 paketik</h3>
+            <p>Барои ҳозима.</p>
+            <div class="product-bottom"><strong>54 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-tab">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./Omeprazol 20 mg.png" alt="Omeprazol 20 mg">
+            <h3>Omeprazol 20 mg</h3>
+            <p>30 капсула · Меъда.</p>
+            <div class="product-bottom"><strong>22 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-grip">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./Mezim Forte.jpg" alt="Mezim Forte">
+            <h3>Mezim Forte</h3>
+            <p>20 ҳаб · Ҳазми ғизо.</p>
+            <div class="product-bottom"><strong>44 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-grip">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./Enterosgel 225 g.webp" alt="Enterosgel 225 g">
+            <h3>Enterosgel 225 g</h3>
+            <p>Тозакунандаи организм.</p>
+            <div class="product-bottom"><strong>92 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-tab">
+            <span class="status prescription">Бо ретсепт</span>
+            <img class="product-img" src="./Amoksiklav mg.jpg" alt="Amoksiklav 875/125 mg">
+            <h3>Amoksiklav 875/125 mg</h3>
+            <p>14 ҳаб · Антибиотик.</p>
+            <div class="product-bottom"><strong>98 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-vit">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./Vitamin D3 2000 IU.jpg" alt="Vitamin D3 2000 IU">
+            <h3>Vitamin D3 2000 IU</h3>
+            <p>60 капсула · Иммунитет.</p>
+            <div class="product-bottom"><strong>115 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-vit">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./Magne B6 Forte.png" alt="Magne B6 Forte">
+            <h3>Magne B6 Forte</h3>
+            <p>50 ҳаб · Асаб ва хоб.</p>
+            <div class="product-bottom"><strong>128 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-det">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./Nurofen Kudakona 150 ml.jpg" alt="Nurofen Kudakona 150 ml">
+            <h3>Nurofen Kudakona 150 ml</h3>
+            <p>Суспензия · Аз 3-моҳагӣ.</p>
+            <div class="product-bottom"><strong>64 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-grip">
+            <span class="status">Бе ретсепт</span>
+            <img class="product-img" src="./Akva Maris Sprey 30 ml.jpg" alt="Khlorgeksidin 0.05%">
+            <h3>Khlorgeksidin 0.05%</h3>
+            <p>100 мл · Антисептик.</p>
+            <div class="product-bottom"><strong>12 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+
+        <!-- ================= ВИТАМИНҲО (16) ================= -->
+        <div class="product cat-vit">
             <span class="status">Бе ретсепт</span>
             <img class="product-img" src="./Витамини C 1000 mg.jpg" alt="Витамини C 1000 mg">
             <h3>Витамини C 1000 mg</h3>
             <p>30 ҳаб · Иммунитет ва энергия.</p>
             <div class="product-bottom"><strong>45 TJS</strong><button type="button">🛒 Ба сабад</button></div>
         </div>
-        <!-- 2 -->
-        <div class="product">
+        <div class="product cat-vit">
             <span class="status">Бе ретсепт</span>
             <img class="product-img" src="./Vitamin D3 2000 IU.jpg" alt="Vitamin D3 2000 IU">
             <h3>Vitamin D3 2000 IU</h3>
             <p>60 капсула · Устухон ва иммунитет.</p>
             <div class="product-bottom"><strong>115 TJS</strong><button type="button">🛒 Ба сабад</button></div>
         </div>
-        <!-- 3 -->
-        <div class="product">
+        <div class="product cat-vit">
             <span class="status">Бе ретсепт</span>
             <img class="product-img" src="./Magne B6 Forte.jpg" alt="Magne B6 Forte">
             <h3>Magne B6 Forte</h3>
             <p>50 ҳаб · Асаб ва хоби ором.</p>
             <div class="product-bottom"><strong>128 TJS</strong><button type="button">🛒 Ба сабад</button></div>
         </div>
-        <!-- 4 -->
-        <div class="product">
+        <div class="product cat-vit">
             <span class="status">Бе ретсепт</span>
             <img class="product-img" src="./Omega-3 1000 mg.jpg" alt="Omega-3 1000 mg">
             <h3>Omega-3 1000 mg</h3>
             <p>60 капсула · Дил ва мағз.</p>
             <div class="product-bottom"><strong>145 TJS</strong><button type="button">🛒 Ба сабад</button></div>
         </div>
-        <!-- 5 -->
-        <div class="product">
+        <div class="product cat-vit">
             <span class="status">Бе ретсепт</span>
             <img class="product-img" src="./Компливит.png" alt="Компливит">
             <h3>Компливит</h3>
             <p>60 ҳаб · Маҷмӯи витаминҳо.</p>
             <div class="product-bottom"><strong>58 TJS</strong><button type="button">🛒 Ба сабад</button></div>
         </div>
-
-        <!-- 6 -->
-        <div class="product">
+        <div class="product cat-vit">
             <span class="status">Бе ретсепт</span>
             <img class="product-img" src="./Супрадин.jpg" alt="Супрадин">
             <h3>Супрадин</h3>
             <p>30 ҳаб · Қувват ва тавоноӣ.</p>
             <div class="product-bottom"><strong>135 TJS</strong><button type="button">🛒 Ба сабад</button></div>
         </div>
-        <!-- 7 -->
-        <div class="product">
+        <div class="product cat-vit">
             <span class="status">Бе ретсепт</span>
             <img class="product-img" src="./Нейробион.jpg" alt="Нейробион">
             <h3>Нейробион</h3>
             <p>20 ҳаб · Витаминҳои гурӯҳи B.</p>
             <div class="product-bottom"><strong>74 TJS</strong><button type="button">🛒 Ба сабад</button></div>
         </div>
-        <!-- 8 -->
-        <div class="product">
+        <div class="product cat-vit">
             <span class="status">Бе ретсепт</span>
             <img class="product-img" src="./Милгамма композитум.png" alt="Милгамма композитум">
             <h3>Милгамма композитум</h3>
             <p>30 ҳаб · Системаи асаб.</p>
             <div class="product-bottom"><strong>162 TJS</strong><button type="button">🛒 Ба сабад</button></div>
         </div>
-        <!-- 9 -->
-        <div class="product">
+        <div class="product cat-vit">
             <span class="status">Бе ретсепт</span>
             <img class="product-img" src="./Витамини E 400 IU.jpg" alt="Витамини E 400 IU">
             <h3>Витамини E 400 IU</h3>
             <p>30 капсула · Пӯст ва антиоксидант.</p>
             <div class="product-bottom"><strong>66 TJS</strong><button type="button">🛒 Ба сабад</button></div>
         </div>
-        <!-- 10 -->
-        <div class="product">
+        <div class="product cat-vit">
             <span class="status">Бе ретсепт</span>
             <img class="product-img" src="./Витамини A (Ретинол).jpg" alt="Витамини A (Ретинол)">
             <h3>Витамини A (Ретинол)</h3>
             <p>30 капсула · Биноӣ ва пӯст.</p>
             <div class="product-bottom"><strong>34 TJS</strong><button type="button">🛒 Ба сабад</button></div>
         </div>
-
-        <!-- 11 -->
-        <div class="product">
+        <div class="product cat-vit">
             <span class="status">Бе ретсепт</span>
             <img class="product-img" src="./Руҳ (Цинк) 25 mg.jpg" alt="Руҳ (Цинк) 25 mg">
             <h3>Руҳ (Цинк) 25 mg</h3>
             <p>60 ҳаб · Муҳофизати бадан.</p>
             <div class="product-bottom"><strong>72 TJS</strong><button type="button">🛒 Ба сабад</button></div>
         </div>
-        <!-- 12 -->
-        <div class="product">
+        <div class="product cat-vit">
             <span class="status">Бе ретсепт</span>
-            <img class="product-img" src="./Оҳан + Кислотаи фолий.jpg" alt="Оҳан (Железо) + Фолий">
+            <img class="product-img" src="./Оҳан + Кислотаи фолий.jpg" alt="Оҳан + Кислотаи фолий">
             <h3>Оҳан + Кислотаи фолий</h3>
             <p>30 ҳаб · Зиddи камхунӣ.</p>
             <div class="product-bottom"><strong>69 TJS</strong><button type="button">🛒 Ба сабад</button></div>
         </div>
-        <!-- 13 -->
-        <div class="product">
+        <div class="product cat-vit">
             <span class="status">Бе ретсепт</span>
             <img class="product-img" src="./Калсий D3 Никомед.jpg" alt="Калсий D3 Никомед">
             <h3>Калсий D3 Никомед</h3>
             <p>60 ҳаб · Устухон ва дандон.</p>
             <div class="product-bottom"><strong>118 TJS</strong><button type="button">🛒 Ба сабад</button></div>
         </div>
-        <!-- 14 -->
-        <div class="product">
+        <div class="product cat-vit">
             <span class="status">Бе ретсепт</span>
             <img class="product-img" src="./Селен + Витамини C.jpg" alt="Селен + Витамини C">
             <h3>Селен + Витамини C</h3>
             <p>40 ҳаб · Муҳофизати ҳуҷайра.</p>
             <div class="product-bottom"><strong>55 TJS</strong><button type="button">🛒 Ба сабад</button></div>
         </div>
-
-        <!-- 15 -->
-        <div class="product">
+        <div class="product cat-vit">
             <span class="status">Бе ретсепт</span>
             <img class="product-img" src="./Аевит.jpg" alt="Аевит">
             <h3>Аевит</h3>
             <p>30 капсула · Витаминҳои A ва E.</p>
             <div class="product-bottom"><strong>24 TJS</strong><button type="button">🛒 Ба сабад</button></div>
         </div>
-        <!-- 16 -->
-        <div class="product">
+        <div class="product cat-vit">
             <span class="status">Бе ретсепт</span>
             <img class="product-img" src="./Пиковит (кӯдакона).jpg" alt="Пиковит барои кӯдакон">
             <h3>Пиковит (кӯдакона)</h3>
             <p>30 ҳаб · Рушд ва иштиҳо.</p>
             <div class="product-bottom"><strong>84 TJS</strong><button type="button">🛒 Ба сабад</button></div>
         </div>
-    </div>
 
-</main>
-
-</body>
-</html>
+        <!-- ================= МЕДТЕХНИКА (10) ================= -->
+        <div class="product cat-med">
+            <span class="status">Кафолат 1 сол</span>
+            <img class="product-img" src="./Тонометри автоматӣ.jpg" alt="Тонометри автоматӣ">
+            <h3>Тонометри автоматӣ</h3>
+            <p>Ченкунии дақиқи фишори хун ва набз.</p>
+            <div class="product-bottom"><strong>340 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-med">
+            <span class="status">Кафолат 1 сол</span>
+            <img class="product-img" src="./Тонометри механикӣ.jpg" alt="Тонометри механикӣ">
+            <h3>Тонометри механикӣ</h3>
+            <p>Бо стетоскоп · Барои хона ва клиника.</p>
+            <div class="product-bottom"><strong>190 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-med">
+            <span class="status">Дар анбор</span>
+            <img class="product-img" src="./Термометри электронӣ.jpg" alt="Термометри электронӣ">
+            <h3>Термометри электронӣ</h3>
+            <p>Санҷиши зуди ҳарорати бадан.</p>
+            <div class="product-bottom"><strong>55 TJS</strong><button type="button">🛒 Ба сабад</button></div>
+        </div>
+        <div class="product cat-med">
+            <span class="status">Дар анбор</span>
+            <img class="product-img" src="./Термометри бетамос.jpg" alt="Термометри бетамос">
+            <h3>Термометри бетамос</h3>
+            <p>Ин
