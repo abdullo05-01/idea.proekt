@@ -1,0 +1,164 @@
+.lekarstva-page {
+    max-width: 1180px;
+    margin: 24px auto 56px;
+    padding: 0 20px;
+}
+
+.health-quote {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: #eaf7ef;
+    border: 1px solid #bce4cb;
+    border-left: 5px solid #169447;
+    border-radius: 14px;
+    padding: 14px 18px;
+    margin-bottom: 20px;
+}
+
+.health-quote span {
+    font-size: 26px;
+}
+
+.health-quote strong {
+    display: block;
+    color: #162238;
+    font-size: 16px;
+}
+
+.health-quote p {
+    margin: 2px 0 0;
+    color: #475569;
+    font-size: 14px;
+}
+
+.products-25 .product {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Ҷойи холии акс то замони гузоштани сурати аслӣ */
+.product-img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+    padding: 8px;
+    margin: 8px 0 10px;
+    color: transparent;
+}
+
+.product-img[src=""]::before,
+.product-img:not([src])::before {
+    content: "";
+}
+
+.nav-toggle,
+.burger-btn {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .lekarstva-page {
+        margin: 16px auto 36px;
+        padding: 0 12px;
+    }
+
+    .health-quote {
+        padding: 12px 14px;
+        gap: 10px;
+    }
+
+    .header {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 12px;
+        gap: 10px;
+        background: #ffffff;
+        border-bottom: 1px solid #e6edf2;
+    }
+
+    .header .logo {
+        flex: 0 0 auto;
+        order: 1;
+    }
+
+    .header .logo img {
+        height: 32px;
+        width: auto;
+        display: block;
+    }
+
+    .header .search {
+        flex: 1 1 auto;
+        min-width: 0;
+        max-width: none;
+        height: 36px;
+        padding: 0 10px;
+        gap: 6px;
+        order: 2;
+    }
+
+    .header .search input {
+        font-size: 12px;
+    }
+
+    .burger-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex: 0 0 auto;
+        order: 3;
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+        border: 1px solid #dbe3ec;
+        background: #f8fafc;
+        color: #162238;
+        font-size: 18px;
+        cursor: pointer;
+        user-select: none;
+    }
+
+    /* Менюи пӯшида — фақат вақти пахши ☰ кушода мешавад */
+    .header .menu {
+        display: none !important;
+        position: absolute;
+        top: 100%;
+        right: 12px;
+        width: 200px;
+        margin-top: 8px;
+        padding: 8px;
+        background: #ffffff;
+        border: 1px solid #e6edf2;
+        border-radius: 14px;
+        box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        z-index: 200;
+        order: 4;
+    }
+
+    .nav-toggle:checked ~ .menu {
+        display: flex !important;
+    }
+
+    .header .menu a {
+        padding: 8px 12px;
+        font-size: 13px;
+        border-radius: 10px;
+        white-space: nowrap;
+    }
+
+    .header .menu a.active::after {
+        display: none;
+    }
+}
